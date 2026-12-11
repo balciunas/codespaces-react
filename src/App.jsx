@@ -5,7 +5,7 @@ function App() {
     <div className="App">
       <header className="App-header">
         <p className="small">
-          Bruh, is this public?       
+          Bruh, is this public? YES / NO?      
         </p> 
       </header>
     </div>
